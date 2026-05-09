@@ -49,3 +49,10 @@ pnpm-debug.log*
 # Misc
 # ========================
 .gemini/
+venv/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.next/
+db_dump.txt
